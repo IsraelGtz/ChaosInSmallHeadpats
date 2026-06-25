@@ -68,7 +68,7 @@ final class GameScene: SKScene {
     private func handleTappedRestartLabel() {
         shouldShowRestartLabel(false)
         viewModel.restartLevel()
-        updateScore()
+        updateScoreLabel()
         adaptScoreLabelWidth()
         viewModel.createBalls(in: view)
         viewModel.addBalls(to: self)
