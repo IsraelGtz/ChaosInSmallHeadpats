@@ -5,7 +5,6 @@
 //  Created by Israel Gutiérrez Castillo on 8.6.2026.
 //
 
-
 import SpriteKit
 
 protocol BallType: CaseIterable {
@@ -13,7 +12,7 @@ protocol BallType: CaseIterable {
     var imageName: String { get }
     var color: UIColor { get }
     var particles: SKEmitterNode? { get }
-    
+
     func isEqual(to other: any BallType) -> Bool
 }
 

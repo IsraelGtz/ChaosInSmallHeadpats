@@ -11,7 +11,7 @@ enum Difficulty {
     case easy
     case normal
     case hard
-    
+
     var ballSizeScaleFactor: Double {
         switch self {
         case .easy:

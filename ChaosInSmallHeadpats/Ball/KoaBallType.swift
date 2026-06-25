@@ -13,7 +13,7 @@ enum KoaBallType: BallType, Equatable {
     case ball3
     case ball4
     case ball5
-    
+
     var imageName: String {
         switch self {
         case .ball1:
@@ -28,12 +28,12 @@ enum KoaBallType: BallType, Equatable {
             "koa5"
         }
     }
-    
-    //TODO: Update this if needed
+
+    // TODO: Update this if needed
     var name: String {
-        self.imageName
+        imageName
     }
-    
+
     var color: UIColor {
         switch self {
         case .ball1:
@@ -48,7 +48,7 @@ enum KoaBallType: BallType, Equatable {
             .green
         }
     }
-    
+
     var particles: SKEmitterNode? {
         switch self {
         case .ball1:

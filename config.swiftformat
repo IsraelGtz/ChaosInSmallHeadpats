@@ -1,0 +1,17 @@
+--allman false
+--indent 4
+--header strip
+--self init-only
+--wraparguments before-first
+--wrapparameters before-first
+--wrapcollections before-first
+--wrapreturntype if-multiline
+--wrapconditions before-first 
+--funcattributes prev-line
+--typeattributes prev-line
+--varattributes same-line
+--marktypes always
+
+--disable preferKeyPath
+--disable initCoderUnavailable
+--enable markTypes

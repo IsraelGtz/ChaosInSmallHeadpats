@@ -5,16 +5,15 @@
 //  Created by Israel Gutiérrez Castillo on 5.6.2026.
 //
 
-import UIKit
-import SpriteKit
 import GameplayKit
+import SpriteKit
+import UIKit
 
 class GameViewController: UIViewController {
-
     override func viewDidLoad() {
         super.viewDidLoad()
- 
-        if let sceneView = self.view as? SKView {
+
+        if let sceneView = view as? SKView {
             let menuScene = MenuScene(size: sceneView.bounds.size)
             menuScene.scaleMode = .aspectFill
             sceneView.presentScene(menuScene)

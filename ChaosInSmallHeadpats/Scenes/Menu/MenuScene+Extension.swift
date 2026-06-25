@@ -1,5 +1,5 @@
 //
-//  Menu+Extension.swift
+//  MenuScene+Extension.swift
 //  ChaosInSmallHeadpats
 //
 //  Created by Israel Gutiérrez Castillo on 24.6.2026.
@@ -15,7 +15,7 @@ extension MenuScene {
         let attributes: [NSAttributedString.Key: Any] = [
             .font: font,
             .foregroundColor: UIColor.white,
-            .paragraphStyle: paragraphStyle
+            .paragraphStyle: paragraphStyle,
         ]
         let titleLabel = SKLabelNode()
         titleLabel.attributedText = NSAttributedString(string: "Chaos in small headpats", attributes: attributes)
@@ -25,7 +25,7 @@ extension MenuScene {
         titleLabel.position = CGPoint(x: frame.midX, y: frame.midY + 100)
         return titleLabel
     }
-    
+
     var playButton: SKLabelNode {
         let playButton = SKLabelNode(fontNamed: "Helvetica")
         playButton.text = "PLAY"
