@@ -13,6 +13,9 @@ class MenuScene: SKScene {
         backgroundColor = .black
         addChild(titleLabel)
         addChild(playButton)
+
+        guard let koaGif else { return }
+        addChild(koaGif)
     }
 
     override func touchesBegan(_ touches: Set<UITouch>, with _: UIEvent?) {

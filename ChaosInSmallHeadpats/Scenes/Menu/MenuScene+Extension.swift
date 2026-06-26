@@ -35,4 +35,16 @@ extension MenuScene {
         playButton.position = CGPoint(x: frame.midX, y: frame.midY)
         return playButton
     }
+
+    var koaGif: SKSpriteNode? {
+        guard let center = view?.center else { return nil }
+
+        let animatedSprite = GifExtractor.setupAnimatedGifSprite(
+            named: "peekingKoa",
+            timePerFrame: 0.2
+        )
+        animatedSprite.setScale(0.33)
+        animatedSprite.position = CGPoint(x: center.x, y: (animatedSprite.size.height / 2) + 15)
+        return animatedSprite
+    }
 }
